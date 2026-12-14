@@ -41,3 +41,7 @@ The objective of this project is to evaluate call centre performance by analyzin
 - Practiced DAX measures and advanced Excel formulas.
 - Developed interactive dashboards using slicers.
 - Improved data analysis and business reporting skills.
+
+## Dashboard Demo
+
+[Watch Call Centre Dashboard Demo](recordings/call_centre_dashboard_demo.mp4)
